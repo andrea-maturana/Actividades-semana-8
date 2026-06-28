@@ -1,0 +1,10 @@
+uname -a: Este comando muestra información del sistema operativo, como el nombre del sistema, 
+la versión del kernel, la arquitectura del equipo y otros datos relacionados con el entorno 
+donde se está ejecutando.
+
+whoami: Este comando muestra el nombre del usuario que tiene la sesión iniciada y 
+que está ejecutando los comandos en la terminal.
+
+Conocer la información del sistema permite identificar el entorno en el que se está 
+trabajando, verificar el usuario con el que se realizan las tareas y facilitar la administración, 
+configuración y solución de problemas del servidor de forma más segura y eficiente.

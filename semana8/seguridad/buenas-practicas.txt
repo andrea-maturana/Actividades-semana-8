@@ -1,0 +1,7 @@
+1. Mantener el sistema operativo y las aplicaciones actualizadas 
+para corregir errores y proteger el equipo contra vulnerabilidades.
+
+2. No abrir enlaces o archivos de origen desconocido, ya que pueden 
+contener virus o intentar robar información personal.
+
+3. Utilizar contraseñas fuertes y diferentes para cada cuenta.

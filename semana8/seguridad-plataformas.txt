@@ -1,0 +1,5 @@
+1. Utilizar contraseñas seguras y cambiarlas periódicamente
+2. Mantener el sistema y las aplicaciones actualizadas
+3. Controlar el acceso a la plataforma, permitiendo que cada usuario tenga solo los permisos necesarios.
+4. Realizar copias de seguridad de la información
+5. Verificar la información compartida y proteger los datos personales
